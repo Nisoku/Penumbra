@@ -10,4 +10,4 @@ ruvector-core = { version = "2.2", default-features = false, features = ["memory
 uuid = { version = "1", features = ["v4"] }
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-getrandom = { version = "0.2", features = ["js"] }
+getrandom = { version = "0.4", features = ["js"] }
