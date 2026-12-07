@@ -11,7 +11,7 @@ serde_json.workspace = true
 tracing.workspace = true
 
 # Candle-based embedding (optional, heavy ML dependency)
-candle-core = { version = "0.10.2", optional = true, default-features = false }
+candle-core = { version = "0.11.0", optional = true, default-features = false }
 candle-nn = { version = "0.10.2", optional = true }
 candle-transformers = { version = "0.10.2", optional = true }
 tokenizers = { version = "0.23.1", optional = true, default-features = false }
